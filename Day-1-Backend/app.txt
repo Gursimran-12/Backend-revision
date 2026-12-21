@@ -1,0 +1,5 @@
+This is a log message from the logger.js file
+This is second time, we are running logger.js
+This is the message from App.js File
+This is the message from App.js File
+This is the message from App.js File
