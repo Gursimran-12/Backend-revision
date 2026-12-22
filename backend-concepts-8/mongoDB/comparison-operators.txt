@@ -1,0 +1,25 @@
+MONGODB: COMPARISON OPERATORS
+
+# Equal to
+db.students.find({ marks: { $eq: 85 } })
+
+# Not equal to
+db.students.find({ marks: { $ne: 85 } })
+
+# Greater than
+db.students.find({ marks: { $gt: 80 } })
+
+# Greater than or equal to
+db.students.find({ marks: { $gte: 80 } })
+
+# Less than
+db.students.find({ marks: { $lt: 80 } })
+
+# Less than or equal to
+db.students.find({ marks: { $lte: 80 } })
+
+# In: match any value in the given list
+db.students.find({ course: { $in: ["MTech", "MCA"] } })
+
+# Not in: match values not in the given list
+db.students.find({ course: { $nin: ["MTech", "MCA"] } })

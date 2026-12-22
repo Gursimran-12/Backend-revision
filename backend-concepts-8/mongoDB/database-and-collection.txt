@@ -1,0 +1,8 @@
+MONGODB: DATABASE AND COLLECTION
+
+show dbs
+use collegeDB
+db
+db.createCollection("students")
+show collections
+db.getCollectionNames()

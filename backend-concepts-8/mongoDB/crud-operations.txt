@@ -1,0 +1,22 @@
+MONGODB: CRUD OPERATIONS
+
+CRUD means Create, Read, Update and Delete.
+
+# CREATE
+db.students.insertOne({
+    name: "Neha", age: 22, course: "MCA", marks: 88
+})
+
+# READ
+db.students.find()
+db.students.findOne({ name: "Neha" })
+
+# UPDATE
+db.students.updateOne(
+    { name: "Neha" },
+    { $set: { marks: 92 } }
+)
+
+# DELETE
+db.students.deleteOne({ name: "Neha" })
+

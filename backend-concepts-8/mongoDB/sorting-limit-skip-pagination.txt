@@ -1,0 +1,24 @@
+MONGODB: SORTING, LIMIT, SKIP AND PAGINATION
+
+# Sort marks ascending (lowest first)
+db.students.find().sort({ marks: 1 })
+
+# Sort marks descending (highest first)
+db.students.find().sort({ marks: -1 })
+
+# Return only the first two documents
+db.students.find().limit(2)
+
+# Skip the first two documents
+db.students.find().skip(2)
+
+# Pagination example: page 1, two records per page
+const page = 1;
+const limit = 2;
+const skip = (page - 1) * limit;
+
+db.students.find()
+    .sort({ name: 1 })
+    .skip(skip)
+    .limit(limit)
+

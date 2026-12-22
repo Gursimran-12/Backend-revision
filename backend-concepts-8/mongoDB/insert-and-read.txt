@@ -1,0 +1,26 @@
+MONGODB: INSERT AND READ DOCUMENTS
+
+# Insert one document
+db.students.insertOne({
+    name: "Aman", age: 22, course: "MTech", marks: 85,
+    city: "Ludhiana", skills: ["JavaScript", "React"]
+})
+
+# Insert multiple documents
+db.students.insertMany([
+    { name: "Simran", age: 23, course: "MCA", marks: 90, city: "Chandigarh", skills: ["Python", "MongoDB"] },
+    { name: "Rahul", age: 21, course: "BTech", marks: 75, city: "Delhi", skills: ["Java", "C++"] },
+    { name: "Priya", age: 22, course: "MTech", marks: 95, city: "Ludhiana", skills: ["Node.js", "MongoDB"] },
+    { name: "Karan", age: 24, course: "MCA", marks: 60, city: "Amritsar", skills: ["HTML", "CSS"] }
+])
+
+# Read all documents
+db.students.find()
+
+# Read one document
+db.students.findOne({ name: "Aman" })
+
+# Read documents matching a condition
+db.students.find({ course: "MTech" })
+
+

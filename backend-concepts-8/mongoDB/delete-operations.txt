@@ -1,0 +1,16 @@
+MONGODB: DELETE OPERATIONS
+
+# Delete one matching document
+db.students.deleteOne({ name: "Rahul" })
+
+# Delete documents matching a condition
+db.students.deleteMany({ marks: { $lt: 65 } })
+
+# Delete every document in the collection
+db.students.deleteMany({})
+
+# Drop the collection
+db.students.drop()
+
+# Drop the currently selected database
+db.dropDatabase()

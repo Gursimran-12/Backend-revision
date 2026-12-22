@@ -1,0 +1,30 @@
+MONGODB: LOGICAL OPERATORS
+
+# AND: both conditions must match
+db.students.find({
+    $and: [
+        { age: { $gte: 21 } },
+        { marks: { $gt: 80 } }
+    ]
+})
+
+# OR: at least one condition must match
+db.students.find({
+    $or: [
+        { city: "Ludhiana" },
+        { city: "Delhi" }
+    ]
+})
+
+# NOT: negate a condition
+db.students.find({
+    marks: { $not: { $gt: 80 } }
+})
+
+# NOR: none of the conditions should match
+db.students.find({
+    $nor: [
+        { city: "Delhi" },
+        { city: "Amritsar" }
+    ]
+})

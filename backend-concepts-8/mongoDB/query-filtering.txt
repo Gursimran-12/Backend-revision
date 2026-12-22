@@ -1,0 +1,21 @@
+MONGODB: QUERY FILTERING
+
+# Find students enrolled in MTech
+db.students.find({ course: "MTech" })
+
+# Find students scoring above 80
+db.students.find({ marks: { $gt: 80 } })
+
+# Find students aged between 21 and 23 (inclusive)
+db.students.find({
+    age: { $gte: 21, $lte: 23 }
+})
+
+# Find students whose skills array contains MongoDB
+db.students.find({ skills: "MongoDB" })
+
+# Combine course and marks filters
+db.students.find({
+    course: "MTech",
+    marks: { $gte: 85 }
+})

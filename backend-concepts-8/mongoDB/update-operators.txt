@@ -1,0 +1,31 @@
+MONGODB: UPDATE OPERATORS
+
+# $set: set or change a field value
+db.students.updateOne(
+    { name: "Aman" },
+    { $set: { city: "Ludhiana" } }
+)
+
+# $inc: increase a numeric value
+db.students.updateOne(
+    { name: "Aman" },
+    { $inc: { marks: 5 } }
+)
+
+# $unset: remove a field
+db.students.updateOne(
+    { name: "Aman" },
+    { $unset: { city: "" } }
+)
+
+# $push: add an item to an array
+db.students.updateOne(
+    { name: "Aman" },
+    { $push: { skills: "MongoDB" } }
+)
+
+# $pull: remove matching item(s) from an array
+db.students.updateOne(
+    { name: "Aman" },
+    { $pull: { skills: "React" } }
+)
