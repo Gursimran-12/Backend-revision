@@ -99,7 +99,7 @@
 
 // const express = require('express');
 // const logger = require('./middleware/logger.js');
-// const loginCheck = require('./middleware/loginCheck')
+// const loginCheck = require('./middleware/loginInfoCheck')
 
 // const app = express();
 // const PORT = 3000;
